@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="demo.us.1" group-title="US / Showcase",Apple BipBop Live HD
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo.us.2" group-title="US / Showcase",Mux Live Showcase 4K
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo.it.1" group-title="IT / Intrattenimento",Apple Stream Showcase IT HD
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo.it.2" group-title="IT / Cinema",Mux Cinema Test FHD
+https://test-streams.mux.dev/pts_shift/master.m3u8
+#EXTINF:-1 tvg-id="demo.de.1" group-title="DE / Kultur",Tears of Steel Live DE HD
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="demo.fr.1" group-title="FR / Cinéma",Sintel Showcase FR HD
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="vod.us.1" group-title="US / Open Movies",Big Buck Bunny (Open Movie)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+#EXTINF:-1 tvg-id="vod.us.2" group-title="US / Open Movies",Elephants Dream (Open Movie)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
+#EXTINF:-1 tvg-id="vod.it.1" group-title="IT / Film Open Source",Sintel (Open Movie)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+#EXTINF:-1 tvg-id="vod.de.1" group-title="DE / Open Filme",Tears of Steel (Open Movie)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
